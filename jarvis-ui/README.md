@@ -29,6 +29,23 @@ http://localhost:5173 dans ton navigateur.
 > Il faut passer par le script (et donc par l'adresse `localhost:5173`) :
 > si tu ouvres `index.html` directement, le navigateur bloque la connexion à Jarvis.
 
+## Mode vocal + accès à l'ordinateur
+
+Pour parler à Jarvis à voix haute, et qu'il puisse lire tes fichiers,
+lancer des commandes et chercher sur le web :
+
+```bash
+bash jarvis-vocal.sh
+```
+
+La première fois, il installe la voix, choisit un modèle selon ta mémoire
+(9B si tu as 16 Go de RAM ou plus, sinon 2B) et règle tout en français.
+Ensuite, la même commande le lance directement.
+
+- Parle, puis fais une pause : il répond à voix haute.
+- Avant de lancer une commande sur ton ordinateur, il te demande la permission.
+- Ton ancienne config est sauvegardée dans `~/.openjarvis/config.toml.avant-vocal`.
+
 ## Si ça ne marche pas
 
 | Ce que tu vois | Quoi faire |
