@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef6f7;
+  --color-brand-100: #d5e9ec;
+  --color-brand-500: #2f7f8c;
+  --color-brand-600: #256874;
+  --color-brand-700: #1d525c;
+  --color-brand-900: #12343a;
+  --font-sans: "Segoe UI", "Arial Hebrew", Arial, "Noto Sans Hebrew", sans-serif;
+}
+
+html, body { height: 100%; }
+body { @apply bg-slate-100 text-slate-900 antialiased; }
+
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(-8px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.card-in { animation: card-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.pulse-soft { animation: pulse-soft 1.4s ease-in-out infinite; }
+
+.scroll-thin::-webkit-scrollbar { width: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }

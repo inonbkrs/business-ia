@@ -1,0 +1,164 @@
+[
+  {
+    "id": "CLM-5501",
+    "client_id": "C002",
+    "policy_id": "POL-100203",
+    "type": "החזר ניתוח (ניתוח ברך פרטי)",
+    "submitted": "2026-11-15",
+    "amount": 18400,
+    "status": "ממתין למסמכים",
+    "missing_documents": [
+      "סיכום אשפוז / מכתב שחרור מבית החולים"
+    ],
+    "received_documents": [
+      "טופס תביעה חתום",
+      "חשבונית מקור מבית החולים",
+      "הפניה מרופא אורתופד"
+    ],
+    "sla_days": 14,
+    "notes": "התיק עבר לבדיקה רפואית ב-2026-11-24. בקשה למסמך נשלחה ב-2026-11-25 לכתובת מייל ישנה (חזר כלא נמסר)."
+  },
+  {
+    "id": "CLM-5502",
+    "client_id": "C002",
+    "policy_id": "POL-100203",
+    "type": "החזר תרופה מחוץ לסל",
+    "submitted": "2026-06-10",
+    "amount": 2350,
+    "status": "שולם",
+    "missing_documents": [],
+    "received_documents": [
+      "מרשם",
+      "קבלה"
+    ],
+    "sla_days": 14,
+    "notes": "שולם ב-2026-06-21."
+  },
+  {
+    "id": "CLM-5503",
+    "client_id": "C004",
+    "policy_id": "POL-100209",
+    "type": "החזר בדיקת MRI",
+    "submitted": "2026-12-01",
+    "amount": 1800,
+    "status": "בטיפול",
+    "missing_documents": [],
+    "received_documents": [
+      "קבלה",
+      "הפניה"
+    ],
+    "sla_days": 14,
+    "notes": ""
+  },
+  {
+    "id": "CLM-5504",
+    "client_id": "C004",
+    "policy_id": "POL-100207",
+    "type": "תאונת רכב – נזק עצמי",
+    "submitted": "2026-10-18",
+    "amount": 12600,
+    "status": "אושר",
+    "missing_documents": [],
+    "received_documents": [
+      "דו״ח שמאי",
+      "תמונות"
+    ],
+    "sla_days": 30,
+    "notes": "ממתין להעברה למוסך."
+  },
+  {
+    "id": "CLM-5505",
+    "client_id": "C006",
+    "policy_id": "POL-100212",
+    "type": "החזר ייעוץ מומחה",
+    "submitted": "2026-11-28",
+    "amount": 950,
+    "status": "ממתין למסמכים",
+    "missing_documents": [
+      "קבלה מקורית"
+    ],
+    "received_documents": [
+      "סיכום ביקור"
+    ],
+    "sla_days": 14,
+    "notes": ""
+  },
+  {
+    "id": "CLM-5506",
+    "client_id": "C008",
+    "policy_id": "POL-100217",
+    "type": "שבר שמשה",
+    "submitted": "2026-11-02",
+    "amount": 1400,
+    "status": "שולם",
+    "missing_documents": [],
+    "received_documents": [
+      "חשבונית"
+    ],
+    "sla_days": 7,
+    "notes": ""
+  },
+  {
+    "id": "CLM-5507",
+    "client_id": "C010",
+    "policy_id": "POL-100221",
+    "type": "החזר טיפולי פיזיותרפיה",
+    "submitted": "2026-09-12",
+    "amount": 2100,
+    "status": "נדחה",
+    "missing_documents": [],
+    "received_documents": [
+      "קבלות"
+    ],
+    "sla_days": 14,
+    "notes": "נדחה: טיפולים מעבר למכסה השנתית (12 טיפולים)."
+  },
+  {
+    "id": "CLM-5508",
+    "client_id": "C011",
+    "policy_id": "POL-100225",
+    "type": "גניבת רכב",
+    "submitted": "2026-11-20",
+    "amount": 68000,
+    "status": "בטיפול",
+    "missing_documents": [
+      "אישור משטרה"
+    ],
+    "received_documents": [
+      "טופס תביעה"
+    ],
+    "sla_days": 30,
+    "notes": ""
+  },
+  {
+    "id": "CLM-5509",
+    "client_id": "C013",
+    "policy_id": "POL-100229",
+    "type": "החזר ניתוח קטרקט",
+    "submitted": "2026-12-03",
+    "amount": 7200,
+    "status": "בטיפול",
+    "missing_documents": [],
+    "received_documents": [
+      "חשבונית",
+      "סיכום ניתוח"
+    ],
+    "sla_days": 14,
+    "notes": ""
+  },
+  {
+    "id": "CLM-5510",
+    "client_id": "C015",
+    "policy_id": "POL-100215",
+    "type": "נזק לצד ג׳",
+    "submitted": "2026-10-30",
+    "amount": 5400,
+    "status": "אושר",
+    "missing_documents": [],
+    "received_documents": [
+      "דו״ח שמאי"
+    ],
+    "sla_days": 30,
+    "notes": ""
+  }
+]

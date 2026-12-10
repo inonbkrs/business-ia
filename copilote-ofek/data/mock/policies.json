@@ -1,0 +1,442 @@
+[
+  {
+    "id": "POL-100200",
+    "client_id": "C001",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 412,
+    "insured_amount": 1500000,
+    "start_date": "2012-04-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "שרה לוי",
+        "relation": "אשה",
+        "percent": 60
+      },
+      {
+        "name": "נועם לוי",
+        "relation": "בן",
+        "percent": 40
+      }
+    ],
+    "premium_history": [
+      {
+        "date": "2025-12-01",
+        "amount": 298
+      },
+      {
+        "date": "2026-12-01",
+        "amount": 412
+      }
+    ],
+    "note": "עדכון פרמיה לפי גיל (מעבר לקבוצת גיל 68). העלאה של 38%."
+  },
+  {
+    "id": "POL-100201",
+    "client_id": "C001",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 265,
+    "insured_amount": 0,
+    "start_date": "2019-06-15",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100202",
+    "client_id": "C001",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 89,
+    "insured_amount": 0,
+    "start_date": "2015-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100203",
+    "client_id": "C002",
+    "type": "בריאות",
+    "name": "ביטוח בריאות – אופק בריאות פלוס",
+    "monthly_premium": 134,
+    "insured_amount": 0,
+    "start_date": "2018-09-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": [],
+    "coverage": "ניתוחים בארץ, תרופות מחוץ לסל, השתלות"
+  },
+  {
+    "id": "POL-100204",
+    "client_id": "C002",
+    "type": "פנסיה",
+    "name": "קרן פנסיה מקיפה – אופק פנסיה",
+    "monthly_premium": 1450,
+    "insured_amount": 0,
+    "start_date": "2010-03-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": [],
+    "accumulated_balance": 286400,
+    "track": "מסלול כללי"
+  },
+  {
+    "id": "POL-100205",
+    "client_id": "C003",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 198,
+    "insured_amount": 1200000,
+    "start_date": "2014-02-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "אורית אברהם",
+        "relation": "אשה (גרושה)",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100206",
+    "client_id": "C003",
+    "type": "רכב",
+    "name": "ביטוח רכב חובה + צד ג׳ – אופק דרכים",
+    "monthly_premium": 180,
+    "insured_amount": 0,
+    "start_date": "2021-08-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100207",
+    "client_id": "C004",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 228,
+    "insured_amount": 0,
+    "start_date": "2013-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100208",
+    "client_id": "C004",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 147,
+    "insured_amount": 950000,
+    "start_date": "2013-02-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100209",
+    "client_id": "C004",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 82,
+    "insured_amount": 0,
+    "start_date": "2013-03-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100210",
+    "client_id": "C005",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 156,
+    "insured_amount": 1000000,
+    "start_date": "2014-01-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100211",
+    "client_id": "C005",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 86,
+    "insured_amount": 0,
+    "start_date": "2014-02-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100212",
+    "client_id": "C006",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 90,
+    "insured_amount": 0,
+    "start_date": "2015-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100213",
+    "client_id": "C006",
+    "type": "פנסיה",
+    "name": "קרן פנסיה מקיפה – אופק פנסיה",
+    "monthly_premium": 1100,
+    "insured_amount": 0,
+    "start_date": "2015-02-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": [],
+    "accumulated_balance": 165500,
+    "track": "מסלול לבני 50 ומטה"
+  },
+  {
+    "id": "POL-100214",
+    "client_id": "C007",
+    "type": "פנסיה",
+    "name": "קרן פנסיה מקיפה – אופק פנסיה",
+    "monthly_premium": 1140,
+    "insured_amount": 0,
+    "start_date": "2016-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": [],
+    "accumulated_balance": 188600,
+    "track": "מסלול כללי"
+  },
+  {
+    "id": "POL-100215",
+    "client_id": "C015",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 246,
+    "insured_amount": 0,
+    "start_date": "2016-02-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100216",
+    "client_id": "C007",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 174,
+    "insured_amount": 1100000,
+    "start_date": "2016-03-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100217",
+    "client_id": "C008",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 252,
+    "insured_amount": 0,
+    "start_date": "2017-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100218",
+    "client_id": "C008",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 183,
+    "insured_amount": 1150000,
+    "start_date": "2017-02-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100219",
+    "client_id": "C009",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 192,
+    "insured_amount": 1200000,
+    "start_date": "2018-01-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100220",
+    "client_id": "C009",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 102,
+    "insured_amount": 0,
+    "start_date": "2018-02-01",
+    "status": "מוקפאת",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100221",
+    "client_id": "C010",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 106,
+    "insured_amount": 0,
+    "start_date": "2019-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100222",
+    "client_id": "C010",
+    "type": "פנסיה",
+    "name": "קרן פנסיה מקיפה – אופק פנסיה",
+    "monthly_premium": 1260,
+    "insured_amount": 0,
+    "start_date": "2019-02-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": [],
+    "accumulated_balance": 257900,
+    "track": "מסלול כללי"
+  },
+  {
+    "id": "POL-100223",
+    "client_id": "C014",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 264,
+    "insured_amount": 0,
+    "start_date": "2019-03-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100224",
+    "client_id": "C011",
+    "type": "פנסיה",
+    "name": "קרן פנסיה מקיפה – אופק פנסיה",
+    "monthly_premium": 1300,
+    "insured_amount": 0,
+    "start_date": "2020-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": [],
+    "accumulated_balance": 281000,
+    "track": "מסלול מנייתי"
+  },
+  {
+    "id": "POL-100225",
+    "client_id": "C011",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 270,
+    "insured_amount": 0,
+    "start_date": "2020-02-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100226",
+    "client_id": "C012",
+    "type": "רכב",
+    "name": "ביטוח רכב מקיף – אופק דרכים",
+    "monthly_premium": 276,
+    "insured_amount": 0,
+    "start_date": "2021-01-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100227",
+    "client_id": "C012",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 219,
+    "insured_amount": 1350000,
+    "start_date": "2021-02-01",
+    "status": "פעילה",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100228",
+    "client_id": "C013",
+    "type": "חיים",
+    "name": "ביטוח חיים ריסק – אופק משפחה",
+    "monthly_premium": 228,
+    "insured_amount": 1400000,
+    "start_date": "2010-01-01",
+    "status": "מבוטלת",
+    "beneficiaries": [
+      {
+        "name": "יורשים על פי דין",
+        "relation": "—",
+        "percent": 100
+      }
+    ],
+    "premium_history": []
+  },
+  {
+    "id": "POL-100229",
+    "client_id": "C013",
+    "type": "בריאות",
+    "name": "ביטוח בריאות משלים – אופק בריאות",
+    "monthly_premium": 118,
+    "insured_amount": 0,
+    "start_date": "2010-02-01",
+    "status": "פעילה",
+    "beneficiaries": [],
+    "premium_history": []
+  }
+]
