@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Arial Hebrew", Arial, "Noto Sans Hebrew", sans-serif;
+}
+
+body { @apply bg-slate-200 text-slate-900 antialiased; }

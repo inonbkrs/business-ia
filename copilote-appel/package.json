@@ -1,0 +1,33 @@
+{
+  "name": "copilote-appel",
+  "version": "1.0.0",
+  "description": "Copilote IA qui écoute un vrai appel téléphonique (démo, données fictives)",
+  "scripts": {
+    "dev": "concurrently -k -n serveur,panneau -c blue,magenta \"tsx watch server/index.ts\" \"vite --config web/vite.config.ts\"",
+    "typecheck": "tsc --noEmit -p server && tsc --noEmit -p web",
+    "build": "vite build --config web/vite.config.ts"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "twilio": "^6.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@twilio/voice-sdk": "^2.19.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "type": "module"
+}
