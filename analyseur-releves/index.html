@@ -380,7 +380,7 @@ function parseDate(v,fmt='dmy'){
 }
 function dateFmt(rows,col){let a=0,b=0;for(const r of rows){const v=r&&r[col];if(typeof v!=='string')continue;const m=v.trim().match(/^(\d{1,2})[\/.\-](\d{1,2})[\/.\-]\d{2,4}/);if(!m)continue;if(+m[1]>12)a++;if(+m[2]>12)b++}return b>a?'mdy':'dmy'}
 function parseDelim(text,d){const rows=[];let row=[],f='',q=false;for(let i=0;i<text.length;i++){const c=text[i];if(q){if(c==='"'){if(text[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"'&&f.trim()==='')q=true,f='';else if(c===d){row.push(f.trim());f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n')i++;row.push(f.trim());rows.push(row);row=[];f=''}else f+=c}if(f!==''||row.length){row.push(f.trim());rows.push(row)}return rows.filter(r=>r.some(x=>x!==''))}
-function parseText(t){t=t.replace(/^﻿/,'');const sample=t.slice(0,4000);let best=null;for(const d of ['\t',';',',','|']){const rows=parseDelim(sample,d);const lens=rows.map(r=>r.length).sort((a,b)=>a-b);const med=lens.length?lens[lens.length>>1]:0;if(med>=2&&(!best||med>best.med))best={d,med}}return parseDelim(t,best?best.d:',')}
+function parseText(t){t=t.replace(/^\ufeff/,'');const sample=t.slice(0,4000);let best=null;for(const d of ['\t',';',',','|']){const rows=parseDelim(sample,d);const lens=rows.map(r=>r.length).sort((a,b)=>a-b);const med=lens.length?lens[lens.length>>1]:0;if(med>=2&&(!best||med>best.med))best={d,med}}return parseDelim(t,best?best.d:',')}
 
 const HK=[['bal',['solde','balance','יתרה']],['cur',['devise','currency','מטבע']],['date',['date','תאריך','datum','fecha','jour']],['debit',['debit','חובה','withdrawal','retrait','sortie','outflow','paid out','money out','depense','משיכה']],['credit',['credit','זכות','deposit','entree','inflow','paid in','money in','recette','הפקדה']],['desc',['description','libelle','תיאור','בית עסק','merchant','details','detail','פרטים','פירוט','payee','beneficiaire','label','memo','narrative','פעולה','operation','nom','name','שם','asmachta']],['amt',['montant','amount','סכום','sum','valeur','value','חיוב','total']]];
 function htype(c){if(typeof c!=='string')return null;const s=norm(c);if(!s||s.length>40)return null;for(const[t,ks]of HK)if(ks.some(k=>s.includes(k))){let p=2;if(t==='date'&&/ערך|valeur|value/.test(s))p=1;if(t==='amt'){if(/חיוב|charge|billing|debite/.test(s))p=3;else if(/עסקה|transaction|origin/.test(s))p=1}return{t,p}}return null}
@@ -438,7 +438,7 @@ let LAST=null,TX=[],FLIP=false,MONTH='all';
 const msg=(t,err)=>{const e=$('#imp-msg');e.textContent=t;e.className='small'+(err?' err':'')};
 async function readFile(f){
  const name=f.name.toLowerCase(),buf=await f.arrayBuffer();
- if(/\.(csv|txt|tsv)$/.test(name)){let t=new TextDecoder('utf-8').decode(buf);if((t.match(/�/g)||[]).length>2){try{t=new TextDecoder('windows-1255').decode(buf)}catch(e){}}return[parseText(t)]}
+ if(/\.(csv|txt|tsv)$/.test(name)){let t=new TextDecoder('utf-8').decode(buf);if((t.match(/\ufffd/g)||[]).length>2){try{t=new TextDecoder('windows-1255').decode(buf)}catch(e){}}return[parseText(t)]}
  if(!window.XLSX)throw new Error('La librairie de lecture Excel ne s\'est pas chargée. Vérifie ta connexion, ou exporte en CSV.');
  const wb=XLSX.read(buf,{type:'array'});
  return wb.SheetNames.map(n=>XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,raw:true,defval:null,blankrows:false}));
